@@ -1,0 +1,12 @@
+﻿{
+  "name": "aws-ha-nodejs-app",
+  "version": "1.0.0",
+  "description": "Highly Available Node.js + Express App deployed on AWS EC2, ALB, and ASG",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
