@@ -4,7 +4,8 @@
   "description": "Highly Available Node.js + Express App with Amazon RDS MySQL",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "node --check server.js && node -e \"const pkg = require('./package.json'); if (!pkg.dependencies.express || !pkg.dependencies.mysql2) process.exit(1); console.log('All dependency and syntax checks passed!');\""
   },
   "dependencies": {
     "express": "^4.19.2",
